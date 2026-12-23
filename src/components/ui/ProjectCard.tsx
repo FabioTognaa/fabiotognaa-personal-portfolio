@@ -45,9 +45,11 @@ function ProjectCard({ project }: { project: Project }) {
         <h2 className="font-display text-ink mt-4 text-2xl font-bold tracking-tight md:text-3xl">
           {title}
         </h2>
-        <p className="text-ink-muted mt-4 text-base leading-relaxed md:text-lg">
-          {description}
-        </p>
+        {description && (
+          <p className="text-ink-muted mt-4 text-base leading-relaxed md:text-lg">
+            {description}
+          </p>
+        )}
       </header>
 
       {stack?.length > 0 && (

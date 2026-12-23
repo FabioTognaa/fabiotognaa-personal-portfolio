@@ -12,7 +12,7 @@ function HomePage() {
       <div className="mx-auto grid max-w-6xl lg:grid-cols-[1.05fr_0.95fr]">
         <div className="bg-hero text-on-hero relative flex flex-col justify-center overflow-hidden px-5 py-14 sm:py-16 md:px-10 md:py-24 lg:min-h-[min(88vh,820px)] lg:px-16 lg:py-28">
           <div className="relative">
-            <p className="reveal section-label !text-accent-glow">
+            <p className="reveal section-label !text-accent-soft">
               Personal portfolio
             </p>
             <h1
@@ -49,7 +49,7 @@ function HomePage() {
         </div>
 
         <div className="bg-canvas relative flex items-center justify-center px-5 py-10 sm:py-12 md:px-10 lg:py-0">
-          <div className="reveal reveal-delay-4 border-line bg-surface motion-lift relative mx-auto aspect-[4/5] w-full max-w-[min(100%,22rem)] overflow-hidden rounded-[1.75rem] border shadow-[0_32px_64px_oklch(20%_0.04_265/0.12)] sm:max-w-md sm:rounded-[2rem]">
+          <div className="reveal reveal-delay-4 border-line bg-surface motion-lift relative mx-auto aspect-[4/5] w-full max-w-[min(100%,22rem)] overflow-hidden rounded-[1.75rem] border sm:max-w-md sm:rounded-[2rem]">
             <picture>
               <source
                 type="image/webp"

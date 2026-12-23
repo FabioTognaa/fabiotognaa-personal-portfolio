@@ -31,7 +31,7 @@ function ExperienceEntry({
         />
       </div>
 
-      <article className="surface-panel p-6 pt-4 md:p-8 md:pt-5">
+      <article className="md:pt-3">
         <h3 className="font-display text-ink mt-2 text-xl font-bold md:text-2xl">
           {entry.company}
         </h3>

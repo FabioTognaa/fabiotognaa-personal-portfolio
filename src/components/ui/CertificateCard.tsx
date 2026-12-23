@@ -14,7 +14,7 @@ function CertificateCard({ certificate }: { certificate: Certificate }) {
         {certificate.links.map((link) => (
           <li key={link.href}>
             <a
-              className="skill-tag hover:border-accent-glow transition-all duration-150 hover:-translate-y-1"
+              className="skill-tag hover:border-accent-soft transition-all duration-150 hover:-translate-y-1"
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"

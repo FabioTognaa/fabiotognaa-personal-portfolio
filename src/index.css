@@ -14,7 +14,7 @@
   --color-hero-elevated: oklch(22% 0.055 262);
   --color-accent: oklch(45% 0.085 255);
   --color-accent-deep: oklch(35% 0.075 257);
-  --color-accent-glow: oklch(84% 0.03 255);
+  --color-accent-soft: oklch(84% 0.03 255);
   --color-line: oklch(88% 0.02 265);
   --color-on-hero: oklch(96% 0.01 265);
   --color-on-accent: oklch(98% 0.005 265);
@@ -185,16 +185,16 @@ h3 {
   }
 
   .btn-primary-on-dark {
-    @apply bg-on-hero text-hero focus-visible:outline-accent-glow inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+    @apply bg-on-hero text-hero focus-visible:outline-accent-soft inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
   }
 
   .btn-primary-on-dark:hover {
     transform: translate3d(0, -3px, 0);
-    @apply bg-accent-glow text-hero;
+    @apply bg-accent-soft text-hero;
   }
 
   .btn-ghost {
-    @apply border-line bg-surface/80 text-ink focus-visible:outline-accent inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold no-underline backdrop-blur-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+    @apply border-line bg-surface text-ink focus-visible:outline-accent inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
   }
 
   .btn-ghost:hover {
@@ -203,12 +203,12 @@ h3 {
   }
 
   .btn-ghost-on-dark {
-    @apply border-on-hero/25 bg-hero-elevated/50 text-on-hero focus-visible:outline-accent-glow inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold no-underline backdrop-blur-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+    @apply border-on-hero/25 bg-hero-elevated/50 text-on-hero focus-visible:outline-accent-soft inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
   }
 
   .btn-ghost-on-dark:hover {
     transform: translate3d(0, -3px, 0);
-    @apply border-accent-glow bg-hero-elevated;
+    @apply border-accent-soft bg-hero-elevated;
   }
 
   .surface-panel {
@@ -226,7 +226,6 @@ h3 {
 
   .mobile-drawer::backdrop {
     background: oklch(16% 0.05 265 / 0.4);
-    backdrop-filter: blur(4px);
     animation: fade var(--duration-panel) var(--ease-fluid);
   }
 
@@ -316,7 +315,7 @@ h3 {
   }
 
   .site-header {
-    @apply border-line/60 bg-canvas/80 sticky top-0 z-50 border-b pt-[env(safe-area-inset-top,0px)] backdrop-blur-md;
+    @apply border-line/60 bg-canvas sticky top-0 z-50 border-b pt-[env(safe-area-inset-top,0px)];
     transform: translate3d(0, 0, 0);
     transition:
       background-color var(--duration-ui) var(--ease-soft),
@@ -325,7 +324,7 @@ h3 {
   }
 
   .site-header[data-scrolled] {
-    @apply border-line/90 bg-surface/96 shadow-[0_10px_40px_oklch(16%_0.05_265/0.1)];
+    @apply border-line/90 bg-surface;
   }
 
   .site-header__bar {
@@ -536,7 +535,6 @@ h3 {
 
   .about-quote {
     @apply border-line/80 bg-surface relative w-full min-w-0 rounded-2xl border px-7 py-8 md:rounded-[1.35rem] md:px-10 md:py-10;
-    box-shadow: 0 20px 48px oklch(20% 0.04 265 / 0.06);
   }
 
   .about-quote__mark {

@@ -57,6 +57,12 @@ export const projects = [
     link: "",
   },
   {
+    id: "gymapp",
+    title: "Gymapp",
+    description: "",
+    stack: [],
+  },
+  {
     id: "slot-4",
     title: "Coming soon...",
     description:

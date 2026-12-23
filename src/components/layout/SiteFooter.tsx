@@ -26,7 +26,7 @@ function SiteFooter() {
           </div>
 
           <div>
-            <p className="section-label text-accent-glow!">Navigazione</p>
+            <p className="section-label text-accent-soft!">Navigazione</p>
             <ul className="mt-4 space-y-2 text-sm">
               {siteNav.map((item) => (
                 <li key={item.label}>
@@ -42,7 +42,7 @@ function SiteFooter() {
           </div>
 
           <div>
-            <p className="section-label text-accent-glow!">Contatti</p>
+            <p className="section-label text-accent-soft!">Contatti</p>
             <ul className="text-on-hero/85 mt-4 space-y-3 text-sm">
               <li>
                 <a
@@ -68,7 +68,7 @@ function SiteFooter() {
                   href={s.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="motion-link text-accent-glow hover:text-on-hero text-sm font-medium underline-offset-4 hover:underline"
+                  className="motion-link text-accent-soft hover:text-on-hero text-sm font-medium underline-offset-4 hover:underline"
                 >
                   {s.label}
                 </a>
