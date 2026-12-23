@@ -1,5 +1,4 @@
 import SkillGroupCard from "../ui/SkillGroupCard";
-import SectionShapes from "../ui/SectionShapes";
 import Reveal from "../ui/Reveal";
 import { skillGroups } from "../../lib/skills";
 import { certificates } from "../../lib/certificates";
@@ -23,7 +22,6 @@ function SkillsPage() {
         className="section-pad scroll-mt-header relative mx-auto max-w-7xl overflow-hidden xl:max-w-[88rem]"
         aria-labelledby="skills-heading"
       >
-        <SectionShapes variant={1} />
         <Reveal className="skills-intro relative">
           <div className="skills-intro__head">
             <p className="section-label">Competenze</p>
@@ -36,14 +34,13 @@ function SkillsPage() {
           </div>
         </Reveal>
 
-        <div className="relative grid grid-cols-2 gap-6 md:mt-24">
-          {groups.map((group, index) => (
+        <div className="cascade relative">
+          {groups.map((group) => (
             <Reveal
               key={group.id}
-              delay={80 + index * 80}
               className={"skills-layout__item"}
             >
-              <SkillGroupCard group={group} featured={group.id === "backend"} />
+              <SkillGroupCard group={group} />
             </Reveal>
           ))}
         </div>
@@ -53,7 +50,6 @@ function SkillsPage() {
         className="section-pad relative mx-auto max-w-7xl overflow-hidden pt-0 xl:max-w-[88rem]"
         aria-labelledby="certifications-heading"
       >
-        <SectionShapes variant={2} />
         <Reveal className="skills-intro relative">
           <div className="skills-intro__head">
             <h2
@@ -64,7 +60,7 @@ function SkillsPage() {
             </h2>
           </div>
         </Reveal>
-        <div className="relative flex flex-row gap-6 md:mt-24">
+        <div className="cascade relative">
           {certificates.map((certificate) => (
             <Reveal key={certificate.id} className={"skills-layout__item"}>
               <CertificateCard certificate={certificate} />

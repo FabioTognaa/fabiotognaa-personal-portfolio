@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import ProjectsCarousel from "../components/ui/ProjectsCarousel";
-import SectionShapes from "../components/ui/SectionShapes";
+import ProjectCard from "../components/ui/ProjectCard";
 import { projects } from "../lib/projects";
 import { CV_PATH, CV_FILENAME } from "../lib/static-assets";
 ---
@@ -15,7 +14,6 @@ import { CV_PATH, CV_FILENAME } from "../lib/static-assets";
     class="section-pad scroll-mt-header relative mx-auto max-w-7xl overflow-hidden xl:max-w-[88rem]"
     aria-labelledby="projects-heading"
   >
-    <SectionShapes variant={3} />
     <div class="projects-intro relative" data-reveal>
       <div class="projects-intro__head">
         <p class="section-label">Progetti</p>
@@ -43,9 +41,13 @@ import { CV_PATH, CV_FILENAME } from "../lib/static-assets";
           </div>
         </div>
       ) : (
-        <div class="projects-carousel-wrap reveal-scroll relative" data-reveal style="--reveal-delay: 80ms">
-          <ProjectsCarousel client:visible projects={projects} />
-        </div>
+        <ul class="cascade relative list-none p-0">
+          {projects.map((project) => (
+            <li class="reveal-scroll" data-reveal>
+              <ProjectCard project={project} />
+            </li>
+          ))}
+        </ul>
       )
     }
 

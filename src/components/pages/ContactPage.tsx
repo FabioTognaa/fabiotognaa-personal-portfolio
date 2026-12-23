@@ -1,7 +1,6 @@
 import { useMemo, useState, type FormEvent } from "react";
 import Button from "../ui/Button";
 import Reveal from "../ui/Reveal";
-import SectionShapes from "../ui/SectionShapes";
 import type {
   ContactField,
   ContactFieldErrors,
@@ -141,7 +140,6 @@ function ContactPage() {
 
   return (
     <div className="section-pad relative overflow-hidden">
-      <SectionShapes variant={1} />
       <div className="relative mx-auto max-w-xl">
         <Reveal>
           <p className="section-label">Contatto</p>

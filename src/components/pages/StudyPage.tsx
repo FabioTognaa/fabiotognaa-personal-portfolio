@@ -1,5 +1,4 @@
 import Reveal from "../ui/Reveal";
-import SectionShapes from "../ui/SectionShapes";
 import StudyEntry from "../ui/StudyEntry";
 import ExperienceEntry from "../ui/ExperienceEntry";
 import { studyPath } from "../../lib/study";
@@ -13,7 +12,6 @@ function StudyPage() {
         className="section-pad bg-surface/50 scroll-mt-header relative overflow-hidden"
         aria-labelledby="experience-heading"
       >
-        <SectionShapes variant={1} />
         <div className="relative mx-auto max-w-6xl">
           <Reveal>
             <p className="section-label">Percorso</p>
@@ -38,7 +36,6 @@ function StudyPage() {
         className="section-pad bg-surface/90 relative overflow-hidden"
         aria-labelledby="study-heading"
       >
-        <SectionShapes variant={2} />
         <div className="relative mx-auto max-w-6xl">
           <Reveal>
             <p className="section-label">Percorso</p>

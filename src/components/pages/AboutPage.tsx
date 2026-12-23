@@ -1,5 +1,4 @@
 import Reveal from "../ui/Reveal";
-import SectionShapes from "../ui/SectionShapes";
 import { DIRECTIONS } from "../../lib/about";
 
 function AboutQuote({
@@ -31,7 +30,6 @@ function AboutPage() {
       className="section-pad section-pad--after-hero scroll-mt-header relative mx-auto max-w-7xl overflow-hidden"
       aria-labelledby="about-heading"
     >
-      <SectionShapes variant={4} />
       <Reveal className="relative">
         <p className="section-label">Chi sono</p>
         <h1

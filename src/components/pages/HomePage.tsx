@@ -1,5 +1,4 @@
 import Button from "../ui/Button";
-import SectionShapes from "../ui/SectionShapes";
 import { CV_PATH, CV_FILENAME } from "../../lib/static-assets";
 import { profileImage } from "../../lib/static-assets";
 
@@ -12,7 +11,6 @@ function HomePage() {
     >
       <div className="mx-auto grid max-w-6xl lg:grid-cols-[1.05fr_0.95fr]">
         <div className="bg-hero text-on-hero relative flex flex-col justify-center overflow-hidden px-5 py-14 sm:py-16 md:px-10 md:py-24 lg:min-h-[min(88vh,820px)] lg:px-16 lg:py-28">
-          <SectionShapes variant={2} />
           <div className="relative">
             <p className="reveal section-label !text-accent-glow">
               Personal portfolio

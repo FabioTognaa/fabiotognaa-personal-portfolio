@@ -1,5 +1,5 @@
 /**
- * Scheda singolo progetto per la pagina Projects.
+ * Voce singola per la pagina Projects.
  *
  * Mostra contesto, titolo, descrizione, stack tecnologico (con icone lazy-loaded)
  * e link a repository/demo. Se mancano link e lo status è "coming-soon",
@@ -31,7 +31,7 @@ function ProjectCard({ project }: { project: Project }) {
   const hasActions = hasGithub || hasLink || mentionLinks.length > 0;
 
   return (
-    <article className="project-card surface-panel motion-lift flex h-full flex-col p-6 md:p-8 lg:p-10">
+    <article className="max-w-4xl">
       {/* Intestazione: meta (contesto, badge) + titolo + descrizione. */}
       <header className="project-card__header">
         <div className="flex flex-wrap items-center gap-3">
@@ -63,8 +63,8 @@ function ProjectCard({ project }: { project: Project }) {
         </ul>
       )}
 
-      {/* Footer in fondo alla card: link esterni o testo placeholder. */}
-      <footer className="project-card__actions mt-auto pt-8">
+      {/* Azioni: link esterni o testo placeholder. */}
+      <footer className="project-card__actions pt-8">
         {hasActions ? (
           <div className="flex flex-wrap gap-3">
             {hasGithub && (

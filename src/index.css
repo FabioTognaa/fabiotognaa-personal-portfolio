@@ -12,9 +12,9 @@
   --color-ink-soft: oklch(62% 0.02 265);
   --color-hero: oklch(16% 0.05 265);
   --color-hero-elevated: oklch(22% 0.055 262);
-  --color-accent: oklch(62% 0.19 250);
-  --color-accent-deep: oklch(48% 0.16 252);
-  --color-accent-glow: oklch(78% 0.12 250);
+  --color-accent: oklch(45% 0.085 255);
+  --color-accent-deep: oklch(35% 0.075 257);
+  --color-accent-glow: oklch(84% 0.03 255);
   --color-line: oklch(88% 0.02 265);
   --color-on-hero: oklch(96% 0.01 265);
   --color-on-accent: oklch(98% 0.005 265);
@@ -87,26 +87,6 @@ body {
   background-color: var(--color-canvas);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  opacity: 0.35;
-  background-image:
-    radial-gradient(
-      ellipse 120% 80% at 100% 0%,
-      oklch(88% 0.08 250 / 0.25),
-      transparent 55%
-    ),
-    radial-gradient(
-      ellipse 80% 60% at 0% 100%,
-      oklch(92% 0.04 85 / 0.5),
-      transparent 50%
-    );
-  pointer-events: none;
 }
 
 h1,
@@ -196,7 +176,7 @@ h3 {
   }
 
   .btn-primary {
-    @apply bg-accent text-on-accent focus-visible:outline-accent inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold no-underline shadow-[0_8px_24px_oklch(48%_0.16_252/0.35)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+    @apply bg-accent text-on-accent focus-visible:outline-accent inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
   }
 
   .btn-primary:hover {
@@ -387,89 +367,17 @@ h3 {
     min-width: 0;
   }
 
-  .projects-carousel-wrap {
-    margin-top: clamp(2.5rem, 5.5vw, 3.75rem);
-    min-width: 0;
+  /* progetti e competenze: elenco a cascata, senza card */
+  .cascade {
+    margin-top: clamp(2rem, 4vw, 3rem);
   }
 
-  .projects-carousel {
-    display: grid;
-    gap: clamp(1rem, 2.5vw, 1.25rem);
+  .cascade > * {
+    padding-block: clamp(2rem, 4vw, 3rem);
   }
 
-  .projects-carousel__track {
-    display: flex;
-    gap: clamp(1rem, 3vw, 1.5rem);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: 0.125rem;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    padding-block: 0.125rem;
-  }
-
-  .projects-carousel__track::-webkit-scrollbar {
-    display: none;
-  }
-
-  .projects-carousel__track:focus-visible {
-    outline: 2px solid oklch(62% 0.19 250);
-    outline-offset: 4px;
-    border-radius: 0.5rem;
-  }
-
-  .projects-carousel__slide {
-    flex: 0 0 100%;
-    scroll-snap-align: start;
-    min-width: 0;
-  }
-
-  .projects-carousel__controls {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-
-  .projects-carousel__nav {
-    display: flex;
-    gap: 0.5rem;
-  }
-
-  .projects-carousel__btn {
-    @apply border-line bg-surface text-ink inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full border outline-none;
-    transition:
-      transform var(--duration-quick) var(--ease-fluid),
-      border-color var(--duration-ui) var(--ease-soft),
-      background-color var(--duration-ui) var(--ease-soft),
-      color var(--duration-quick) var(--ease-soft),
-      opacity var(--duration-ui) var(--ease-soft);
-  }
-
-  .projects-carousel__btn:hover:not(:disabled) {
-    transform: translate3d(0, -2px, 0);
-    border-color: oklch(62% 0.19 250 / 0.45);
-    color: oklch(48% 0.16 252);
-  }
-
-  .projects-carousel__btn:focus-visible {
-    outline: 2px solid oklch(62% 0.19 250);
-    outline-offset: 2px;
-  }
-
-  .projects-carousel__btn:disabled {
-    cursor: not-allowed;
-    opacity: 0.38;
-  }
-
-  .projects-carousel__hint {
-    max-width: 42ch;
-    line-height: 1.5;
-  }
-
-  .project-card {
-    min-height: clamp(18rem, 42vw, 22rem);
+  .cascade > * + * {
+    @apply border-line border-t;
   }
 
   .project-card__context {
@@ -532,30 +440,6 @@ h3 {
     letter-spacing: -0.01em;
   }
 
-  .skill-card.surface-panel {
-    @apply border-line bg-surface;
-    box-shadow: none;
-    transition:
-      border-color var(--duration-ui) var(--ease-soft),
-      box-shadow var(--duration-ui) var(--ease-fluid);
-  }
-
-  .skill-card.surface-panel::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    border-radius: inherit;
-    opacity: 0.55;
-  }
-
-  .skill-card.surface-panel:hover {
-    @apply border-line;
-    box-shadow: 0 12px 28px oklch(20% 0.04 265 / 0.06);
-  }
-
   .about-pairs {
     display: flex;
     flex-direction: column;
@@ -608,7 +492,7 @@ h3 {
     font-size: 2.5rem;
     font-weight: 700;
     line-height: 1;
-    color: oklch(62% 0.19 250 / 0.65);
+    color: color-mix(in oklab, var(--color-accent) 65%, transparent);
     letter-spacing: -0.03em;
   }
 
@@ -647,7 +531,7 @@ h3 {
     height: 2px;
     margin-bottom: 1.125rem;
     border-radius: 1px;
-    background: oklch(62% 0.19 250 / 0.45);
+    background: color-mix(in oklab, var(--color-accent) 45%, transparent);
   }
 
   .about-quote {
@@ -738,7 +622,4 @@ h3 {
     transform: none;
   }
 
-  .skill-card.surface-panel:hover {
-    box-shadow: none;
-  }
 }

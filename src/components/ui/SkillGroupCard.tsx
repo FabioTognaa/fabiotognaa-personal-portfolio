@@ -1,10 +1,10 @@
 import LazySkillIcon from "./LazySkillIcon";
 import type { SkillGroup } from "../../lib/types";
 
-function SkillGroupCard({ group }: { group: SkillGroup; featured?: boolean }) {
+function SkillGroupCard({ group }: { group: SkillGroup }) {
   return (
     <article
-      className={`skill-card surface-panel relative flex h-full flex-col overflow-hidden p-6 md:p-8`}
+      className="max-w-4xl"
     >
       <header className="skill-card__header relative">
         <h2 className="skill-card__title">{group.title}</h2>
@@ -12,7 +12,7 @@ function SkillGroupCard({ group }: { group: SkillGroup; featured?: boolean }) {
       </header>
 
       <ul
-        className="skill-card__tags relative mt-auto flex flex-wrap pt-5"
+        className="skill-card__tags relative flex flex-wrap pt-5"
         aria-label={`Competenze: ${group.title}`}
       >
         {group.items.map((item) => {

@@ -2,13 +2,13 @@ import type { Certificate } from "../../lib/types";
 
 function CertificateCard({ certificate }: { certificate: Certificate }) {
   return (
-    <article className="skill-card surface-panel relative flex h-full flex-col overflow-hidden p-6 md:p-8">
+    <article className="max-w-4xl">
       <header className="skill-card__header relative">
         <h2 className="skill-card__title">{certificate.title}</h2>
       </header>
 
       <ul
-        className="skill-card__tags relative mt-auto flex flex-wrap pt-5"
+        className="skill-card__tags relative flex flex-wrap pt-5"
         aria-label={`Certificati: ${certificate.title}`}
       >
         {certificate.links.map((link) => (
