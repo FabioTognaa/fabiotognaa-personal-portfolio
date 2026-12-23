@@ -31,7 +31,7 @@ function StudyEntry({
         />
       </div>
 
-      <article className="surface-panel p-6 md:p-8">
+      <article>
         <p className="text-accent text-xs font-semibold tracking-wider uppercase">
           {entry.period}
         </p>
